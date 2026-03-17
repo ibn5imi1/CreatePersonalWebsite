@@ -1,0 +1,148 @@
+
+body {
+    font-family: 'El Messiri', sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+    padding: 0px;
+}
+
+section {
+    width: 100%;
+}
+
+/* start header */
+header {
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    background-color: #353637;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #32a0c2;
+    padding: 0 50px;
+}
+
+#branding h1 {
+    font-size: 28px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul {
+    margin-top: 0px;
+    list-style-type: none;
+}
+
+header ul li {
+    float: right;
+    margin-left: 15px;
+}
+
+header .highlight,
+header .current a {
+    color: #32a0c2;
+}
+
+/* end header */
+
+/* start heading */
+#showcase {
+    min-height: 400px;
+    background: url(../img/image.jpg) center no-repeat;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+}
+
+#showcase h1 {
+    margin-top: 100px;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+#showcase p {
+    font-size: 20px;
+}
+
+#newsletter {
+    padding: 15px 40px;
+    color: #ffffff;
+    background: #353637;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: row wrap;
+}
+
+.newsletterForm {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#newsletter input[type="email"] {
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+    flex-grow: 5
+}
+
+.button {
+    height: 38px;
+    background: #cccccc;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #353637;
+    flex-grow: 5;
+    cursor: pointer;
+}
+/* end heading */
+
+/* start boxes */
+#boxes {
+    margin-top: 20px;
+    padding: 60px 120px;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#boxes .box {
+    flex: 30%;
+    text-align: center;
+    margin-left: 30px;
+}
+/* end boxes */
+
+/* start footer */
+footer {
+    width: 100%;
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #32a0c2;
+    text-align: center;
+}
+/* end footer */
+
+/* start responsive */
+@media (max-width: 579px) {
+    #header {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 669px) {
+    #newsletter {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 990px) {
+    #boxes {
+        flex-direction: column;
+    }
+}
+/* end responsive */
